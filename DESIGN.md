@@ -1,14 +1,3 @@
-# Clínica Dentária Dr. Nuno Alves Pereira: design
-**Concept: the shop glass.** Every day the clinic posts its own front with the weekday on the glass. The hero is that front: stone wall, steel frame, white glass, the curved cobalt band, and today's real weekday and hours.
-- Colours from the place: cobalt band, white glass, grey stone. Teal from the logo, for the line-drawn tooth and the "open" dot.
-- Type: Outfit Light (the thin lettering on the door) + Public Sans. No slogan; the headline is a fact.
-- Health rules: no testimonials, ratings, promises or prices. The licence number stays [XXXXX]. Signature motion: the band sweeps across, once.
-
-## Contrast (WCAG AA)
-| Pair | Ratio |
-|---|---|
-| branco no cobalto (#FFFFFF on #14399E) | 9.96 |
-| tinta no branco (#0B1530 on #FFFFFF) | 18.04 |
-| secundário (#59626B on #FFFFFF) | 6.21 |
-| texto (#333D52 on #FFFFFF) | 10.88 |
-
+# Clínica Dentária Dr. Nuno Alves Pereira: design (cook run 2, 25 Dec 2026)
+White, navy from the shopfront band, petrol from the logo ring. Urbanist light, like the logo. Weekday as in their daily posts. Signature: one tooth, each treatment draws its own part. No promises, no testimonials; licence number still [XXXXX].
+Source: cook_email/run2/src/v_clinica.py, build with build.py. Do not edit index.html by hand. Photos are free Unsplash placeholders. Reduced motion shows everything, still.
